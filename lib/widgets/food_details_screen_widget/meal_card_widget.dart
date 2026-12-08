@@ -74,6 +74,8 @@ class MealCardWidget extends StatelessWidget {
       elevation: 2,
       color: Colors.white,
       child: ExpansionTile(
+        tilePadding: const EdgeInsets.symmetric(horizontal: 8.0, vertical: 0.0), // <--- ОСЬ ЦЕ ЗВІЛЬНИТЬ МІСЦЕ!
+  childrenPadding: EdgeInsets.zero,
         initiallyExpanded: initiallyExpanded,
         title: MealHeaderWidget(meal: meal, index: index),
         children: [
